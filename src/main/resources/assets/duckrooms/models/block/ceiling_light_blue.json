@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "duckrooms:block/ceiling_light_top",
+    "front": "duckrooms:block/ceiling_light_blue",
+    "side": "duckrooms:block/ceiling_light_blue"
+  }
+}

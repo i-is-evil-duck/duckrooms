@@ -1,0 +1,41 @@
+# Eclipse
+*.class
+*.jar
+*.war
+*.db
+*.db?
+bin/
+build/
+.gradle
+*.log
+*.tmp
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Minecraft
+run/
+run-data/
+src/generated/
+
+# Mod specifics
+*.psd
+*.fbx
+*.blend

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "duckrooms:block/ceiling_light_white"
+    },
+    "facing=east": {
+      "model": "duckrooms:block/ceiling_light_white",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "duckrooms:block/ceiling_light_white",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "duckrooms:block/ceiling_light_white",
+      "y": 270
+    }
+  }
+}

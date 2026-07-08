@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="duckrooms"
+version="1.0.0"
+displayName="Duck Rooms"
+description="A collection of interior building blocks including wallpaper, carpets, roof tiles, ceiling lights, baseboards, and pool tiles."
+
+[[dependencies.duckrooms]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.duckrooms]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

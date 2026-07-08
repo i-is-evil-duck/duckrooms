@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "duckrooms:block/torn_carpet_yellow"
+  }
+}
